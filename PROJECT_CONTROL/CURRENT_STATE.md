@@ -1,50 +1,115 @@
 SITE OS — CURRENT STATE
 
-Current Version
+Version: 0.1.0
+Last Updated: 2026-12-15
+Development Status: Planning & Architecture
 
-1.0.0
+1. Project Identity
 
-Project Status
+Name: SITE OS
 
-Initial Setup
+Purpose: Personal Construction Management System.
 
-Completed
+Platform: Mobile-first PWA.
 
-- GitHub repository created.
-- Repository visibility configured as Public.
-- README created.
-- PROJECT_CONTROL directory created.
-- MASTER_PLAN.md created and committed.
+Language: Persian (RTL).
 
-Not Started
+Currency: Toman.
 
-- Database implementation.
-- Application architecture implementation.
-- Dashboard development.
-- Project management module.
-- Workforce management.
-- Payroll and finance.
-- Inventory.
-- Reports.
-- PWA installation and deployment.
+Hosting: GitHub Pages.
 
-Current Development Phase
+Repository: Mr-Alavi/site-os
 
-Phase 1 — Core Architecture and Dashboard.
+2. Confirmed Decisions
 
-Current Progress
+- Multi-project management.
+- Full workforce management.
+- Daily wage workers.
+- Hourly wage workers.
+- Contract-based workers.
+- Individual overtime multiplier per worker.
+- Daily and hourly attendance.
+- Independent project finances.
+- Offline-first architecture.
+- IndexedDB database.
+- Modular application architecture.
 
-Project documentation established.
-Application development has not started.
+3. Documentation Status
 
-Next Actions
+- [x] MASTER_PLAN.md
+- [x] CURRENT_STATE.md
+- [x] CHANGELOG.md
+- [x] NEXT_TASK.md
+- [x] DATABASE_SCHEMA.md
+- [x] APPLICATION_ARCHITECTURE.md
 
-1. Define database schema.
-2. Define application navigation.
-3. Finalize dashboard layout.
-4. Review technical architecture.
-5. Begin controlled implementation.
+4. Technical Architecture
 
-Important
+DatabaseManager: Central database access.
 
-Always inspect the latest GitHub source before modifying any project file.
+FinancialEngine: Financial calculations.
+
+WorkforceEngine: Workforce and attendance logic.
+
+InventoryEngine: Materials and inventory.
+
+ProjectEngine: Project management logic.
+
+ApplicationServices: Business operations and validation.
+
+UI Layer: Interface and presentation.
+
+5. Source Code Status
+
+Application code: Not started.
+
+Database implementation: Not started.
+
+Dashboard implementation: Not started.
+
+PWA implementation: Not started.
+
+Testing: Not started.
+
+6. Current Development Phase
+
+Phase 1: Project planning and architecture.
+
+Status: Documentation established.
+
+Phase 2: UI/UX design.
+
+Status: Pending.
+
+Phase 3: Core infrastructure.
+
+Status: Pending.
+
+Phase 4: Business modules.
+
+Status: Pending.
+
+Phase 5: Testing and deployment.
+
+Status: Pending.
+
+7. Immediate Next Objective
+
+Complete the UI/UX design of SITE OS.
+
+First target: Main dashboard.
+
+No application code should be generated before architecture and UI decisions are finalized.
+
+8. Development Protection Rules
+
+- Never rewrite existing code without inspection.
+- Never remove working features unnecessarily.
+- Preserve approved architecture.
+- Keep project documentation synchronized.
+- Record every important decision.
+- Update CURRENT_STATE after every major milestone.
+- Update NEXT_TASK after completing each task.
+- Maintain backward compatibility with existing data.
+
+This document is the current source of truth for project progress.
