@@ -1,60 +1,92 @@
 SITE OS — NEXT TASK
 
-Current Phase
+Current Phase: UI/UX Design
+Priority: High
+Status: Pending
 
-Phase 1 — Core Architecture and Dashboard.
+Main Objective
 
-Current Status
+Design the complete mobile-first user interface of SITE OS before implementation.
 
-Project documentation setup completed up to CHANGELOG.
+Task 01 — Dashboard Design
 
-Immediate Objective
+Design the main dashboard with:
 
-Finalize the application architecture before writing source code.
+1. Professional application header.
+2. Active project selector.
+3. Total project budget.
+4. Total income and expenses.
+5. Outstanding payments.
+6. Workforce statistics.
+7. Today's attendance.
+8. Active tasks.
+9. Recent transactions.
+10. Quick action buttons.
 
-Task Sequence
+Task 02 — Navigation Design
 
-Task 1 — Database Design
+Define:
 
-- Define all database entities.
-- Define relationships.
-- Define unique identifiers.
-- Define validation rules.
-- Define database versioning.
+- Main navigation.
+- More section.
+- Project switching.
+- Module navigation.
+- Modal and bottom sheet behavior.
 
-Task 2 — Application Architecture
+Task 03 — Visual Design System
 
-- Define module responsibilities.
-- Define file dependencies.
-- Define navigation architecture.
-- Define state management.
+Define:
 
-Task 3 — Dashboard Design
+- Dark theme.
+- Color palette.
+- Typography.
+- Spacing.
+- Cards.
+- Buttons.
+- Input fields.
+- Tables and lists.
+- Icons.
+- Responsive behavior.
 
-- Finalize dashboard layout.
-- Define summary cards.
-- Define project selector.
-- Define quick actions.
-- Define financial overview.
+Task 04 — Screen Specifications
 
-Task 4 — Technical Review
+Prepare specifications for:
 
-- Review the complete architecture.
-- Identify potential conflicts.
-- Approve implementation structure.
+- Dashboard.
+- Projects.
+- Workers.
+- Attendance.
+- Payroll.
+- Finance.
+- Inventory.
+- Daily Reports.
+- Tasks.
+- Documents.
+- Analytics.
+- Settings.
 
-Implementation Status
+Completion Criteria
 
-Not started.
+- All main screens are defined.
+- Navigation is consistent.
+- UI follows Persian RTL standards.
+- Mobile usability is prioritized.
+- Architecture compatibility is verified.
 
-Rules
+Development Restrictions
 
-Do not start coding before architecture approval.
+No production code until UI/UX approval.
 
-Do not modify existing files unnecessarily.
+Do not modify approved database architecture without documented justification.
 
-Always inspect the latest GitHub files before implementation.
+Do not create unnecessary files.
+
+Do not rewrite existing files without inspection.
 
 Next Milestone
 
-Complete Phase 1 architecture approval.
+Complete dashboard design and obtain approval.
+
+After approval, proceed to the remaining screens and design system.
+
+SITE OS development must follow NEXT_TASK.md as the active development instruction.
